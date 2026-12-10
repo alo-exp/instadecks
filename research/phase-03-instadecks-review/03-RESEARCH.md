@@ -1177,10 +1177,10 @@ All four CONTEXT.md open questions resolved above. Remaining smaller open items 
 - `/Users/shafqat/Documents/Projects/instadecks/skills/review/references/findings-schema.md` — locked v1.0 contract
 - `/Users/shafqat/Documents/Projects/instadecks/tests/fixtures/sample-findings.json` — canonical fixture
 - `/Users/shafqat/Documents/Projects/instadecks/skills/annotate/scripts/index.js` — `runAnnotate` export contract
-- `/Users/shafqat/Documents/Projects/instadecks/.planning/phases/02-instadecks-annotate/02-RESEARCH.md` — Phase 2 baseline
+- `/Users/shafqat/Documents/Projects/instadecks/research/phase-02-instadecks-annotate/02-RESEARCH.md` — Phase 2 baseline
 - `/Users/shafqat/Documents/Projects/instadecks/.planning/phases/02-instadecks-annotate/02-PATTERNS.md` — banner / test conventions
 - `/Users/shafqat/Documents/Projects/instadecks/.planning/phases/02-instadecks-annotate/02-04-SUMMARY.md` — Tier 1 normalization precedent (P-05 motivation)
-- `/Users/shafqat/Documents/Projects/instadecks/.planning/research/SUMMARY.md` — original critical alignment decisions
+- `/Users/shafqat/Documents/Projects/instadecks/research/instadecks-v1-project-research/SUMMARY.md` — original critical alignment decisions
 - `/Users/shafqat/Documents/Projects/instadecks/tools/normalize-pptx-sha.js` — jszip-as-test-utility precedent
 - `/Users/shafqat/Documents/Projects/instadecks/node_modules/jszip/package.json` — version 3.10.1 verified
 - `/Users/shafqat/Documents/Projects/instadecks/node_modules/pptxgenjs/package.json` — `jszip: "^3.10.1"` direct dep verified

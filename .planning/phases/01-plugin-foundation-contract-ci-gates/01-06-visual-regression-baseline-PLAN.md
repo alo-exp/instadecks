@@ -62,7 +62,7 @@ Purpose: FOUND-09 + D-06 — every later phase has a stable visual-regression ba
 
 <context>
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-CONTEXT.md
-@.planning/phases/01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
+@research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-PATTERNS.md
 @CLAUDE.md
 </context>

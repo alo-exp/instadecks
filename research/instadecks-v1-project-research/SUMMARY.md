@@ -28,7 +28,7 @@ The stack is small and prescriptive: a single Claude Code plugin with two model-
 - **`node --test` built-in test runner**: zero-dep unit testing matching silver-bullet/topgun in-house precedent
 - **alo-exp/instadecks repo + alo-labs/claude-plugins marketplace**: distribution path is the same one used by silver-bullet, topgun, multai
 
-For full detail see `.planning/research/STACK.md`.
+For full detail see `research/instadecks-v1-project-research/STACK.md`.
 
 ### Expected Features
 
@@ -53,7 +53,7 @@ The feature set is anchored in PROJECT.md's Active list, the existing `deck-desi
 
 **Anti-features (explicit exclusions):** template library, python-pptx, mutating user decks in-place, real-time collaboration, embedded video / animations / transitions, stock-photo bundling, slide-count caps, web UI / GUI, PPTX→Google Slides conversion, any rewrite of `annotate.js` geometry.
 
-For full detail see `.planning/research/FEATURES.md`.
+For full detail see `research/instadecks-v1-project-research/FEATURES.md`.
 
 ### Architecture Approach
 
@@ -72,7 +72,7 @@ Multi-skill, single-plugin layout (topgun pattern, not silver-bullet's mega-plug
 
 **Critical contract:** `reviews/design-cycle-N.json` shape maps 1:1 to `annotate.js`'s `SAMPLES` array (slideNum, title, annotations[{sev, nx, ny, text}]) plus genuine flag and rationale. Schema versioned via `schema_version` field for forward migration.
 
-For full detail see `.planning/research/ARCHITECTURE.md`.
+For full detail see `research/instadecks-v1-project-research/ARCHITECTURE.md`.
 
 ### Critical Pitfalls
 
@@ -85,7 +85,7 @@ The four pitfalls below are the highest-cost-if-missed; all twelve from PITFALLS
 
 Other significant pitfalls handled in-phase: pptxgenjs OOXML violations rejected by PowerPoint but accepted by LibreOffice (Phase 4 release gate: open every test deck in real PowerPoint); IBM Plex Sans missing on user machine destroys `charPts` calibration (Phase 1: bundle font under SIL OFL, install on first run); skill description that doesn't trigger activation (Phase 6: 10-prompt activation test ≥ 8/10); manifest schema validation errors (Phase 1: `validate-manifest.js` in CI); Apache-2.0 LICENSE/NOTICE file mistakes (Phase 6: full Apache text + bundled-software section + `licenses/` dir per dep); `allowed-tools` permissions silent-fail in real users' permission modes (Phase 6: test in `default` and `dontAsk`, not just `bypassPermissions`).
 
-For full detail see `.planning/research/PITFALLS.md`.
+For full detail see `research/instadecks-v1-project-research/PITFALLS.md`.
 
 ## Critical Alignment Decisions (Cross-Cutting)
 

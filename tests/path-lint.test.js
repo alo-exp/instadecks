@@ -158,6 +158,29 @@ test('.planning/HANDOFF.json with /Users/ is exempt', () => {
   assert.equal(r.status, 0, 'output=' + r.stdout + r.stderr);
 });
 
+test('research/<title>/*.md with /Users/ is exempt (research narrative)', () => {
+  // Research write-ups moved from .planning/ to research/<title>/ keep the
+  // same narrative exemption they had under .planning/**/*.md.
+  const repo = makeTempRepo();
+  writeFile(
+    repo,
+    'research/phase-02-instadecks-annotate/02-RESEARCH.md',
+    'Source: /Users/foo/Sourcevo/v5-blue-prestige/annotate.js\n'
+  );
+  commitAll(repo, 'init');
+  const r = runLint(repo);
+  assert.equal(r.status, 0, 'output=' + r.stdout + r.stderr);
+});
+
+test('non-markdown file under research/ with /Users/ still fails', () => {
+  const repo = makeTempRepo();
+  writeFile(repo, 'research/bench/run.sh', 'cd /Users/foo/bar\n');
+  commitAll(repo, 'init');
+  const r = runLint(repo);
+  assert.equal(r.status, 1, 'expected exit 1; output=' + r.stdout + r.stderr);
+  assert.match(r.stdout + r.stderr, /research\/bench\/run\.sh/);
+});
+
 test('C:\\\\Users on a single line is caught (escaped-backslash form)', () => {
   // (PC-07) Source-code escaped-backslash form: the JS string literal
   // 'C:\\\\Users\\\\foo\\\\bar' renders four backslash chars on disk

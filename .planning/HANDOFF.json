@@ -36,7 +36,7 @@
   },
   "review_loops": {
     "context": {"passes": 2, "status": "approved", "report": "01-REVIEW-ROUNDS.md"},
-    "research": {"passes": 2, "status": "approved", "report": "01-RESEARCH-REVIEW-ROUNDS.md", "note": "back-filled per silver-bullet WFIN-07"},
+    "research": {"passes": 2, "status": "approved", "report": "research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH-REVIEW-ROUNDS.md", "note": "back-filled per silver-bullet WFIN-07"},
     "plan_check": {"passes": "Pass 1 ISSUES_FOUND (PC-01..PC-13) → fixes → Pass 2 PASS → Pass 3 PASS", "consecutive_clean": 2}
   },
   "blockers": [],

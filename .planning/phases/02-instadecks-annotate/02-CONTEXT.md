@@ -61,7 +61,7 @@ The user did not select these gray areas — defaults are LOCKED as Claude's Dis
 - `.planning/PROJECT.md` — milestone v0.1.0 context.
 - `.planning/REQUIREMENTS.md` §"`/instadecks:annotate` skill (ANNO)" — ANNO-01..11 acceptance.
 - `.planning/ROADMAP.md` §"### Phase 2: `/instadecks:annotate`" — phase goal + 6 success criteria.
-- `.planning/research/SUMMARY.md` — alignment decisions (severity collapse, annotate.js verbatim, schema mapping).
+- `research/instadecks-v1-project-research/SUMMARY.md` — alignment decisions (severity collapse, annotate.js verbatim, schema mapping).
 - `.planning/phases/01-plugin-foundation-contract-ci-gates/01-VERIFICATION.md` — Phase 1 deliverables + locked conventions Phase 2 inherits.
 - `.planning/phases/01-plugin-foundation-contract-ci-gates/.continue-here.md` — Phase 1 anti-pattern table (blocking: never skip SB enforcement) and locked Phase 2 critical work plan.
 

@@ -809,7 +809,7 @@ This mapping is the LOCKED contract. `tests/fixtures/sample-findings.json` shoul
 - Findings schema mapping to SAMPLES is fully extracted and locked at the field level; ready for `findings-schema.md` v1.0 to be written verbatim.
 
 ### File Created
-`.planning/phases/01-plugin-foundation-contract-ci-gates/01-RESEARCH.md`
+`research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH.md`
 
 ### Confidence Assessment
 | Area | Level | Reason |

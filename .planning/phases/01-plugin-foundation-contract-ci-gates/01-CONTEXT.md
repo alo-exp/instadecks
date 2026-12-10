@@ -64,11 +64,11 @@ Deliver a loadable, lint-clean Instadecks plugin skeleton with the JSON findings
 - `HANDOFF.md` — Session pickup notes; known-unknowns to resolve in Phase 1
 
 ### Research synthesis
-- `.planning/research/SUMMARY.md` — 5 critical alignment decisions (severity collapse, annotate.js verbatim, auto-refine convergence, repo locations, Phase 4/5 split)
-- `.planning/research/STACK.md` — pptxgenjs 4.0.1 pin rationale, system tools, font story
-- `.planning/research/FEATURES.md` — Feature surfaces and contract handoffs
-- `.planning/research/ARCHITECTURE.md` — File layout per CLAUDE.md "File layout" §
-- `.planning/research/PITFALLS.md` — soffice race condition (Phase 3), font fallback, Apache-2.0 redistribution gotchas
+- `research/instadecks-v1-project-research/SUMMARY.md` — 5 critical alignment decisions (severity collapse, annotate.js verbatim, auto-refine convergence, repo locations, Phase 4/5 split)
+- `research/instadecks-v1-project-research/STACK.md` — pptxgenjs 4.0.1 pin rationale, system tools, font story
+- `research/instadecks-v1-project-research/FEATURES.md` — Feature surfaces and contract handoffs
+- `research/instadecks-v1-project-research/ARCHITECTURE.md` — File layout per CLAUDE.md "File layout" §
+- `research/instadecks-v1-project-research/PITFALLS.md` — soffice race condition (Phase 3), font fallback, Apache-2.0 redistribution gotchas
 
 ### External / upstream references
 - `/Users/shafqat/Documents/Projects/Sourcevo/v5-blue-prestige/annotate.js` — Source-of-truth `annotate.js` to be SHA-snapshot in Phase 1 (file copied in Phase 2)

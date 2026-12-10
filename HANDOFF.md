@@ -16,7 +16,7 @@ In this exact order — they build on each other:
 4. `.planning/REQUIREMENTS.md` — 67 v1 requirements with REQ-IDs and phase traceability
 5. `.planning/ROADMAP.md` — 7-phase build plan; you are starting Phase 1
 6. `.planning/STATE.md` — current position
-7. `.planning/research/SUMMARY.md` — synthesized research findings (alignment decisions for severity collapse, annotate.js verbatim, auto-refine convergence)
+7. `research/instadecks-v1-project-research/SUMMARY.md` — synthesized research findings (alignment decisions for severity collapse, annotate.js verbatim, auto-refine convergence)
 8. `docs/workflows/full-dev-cycle.md` — the Silver Bullet workflow you'll execute against Phase 1
 
 The four detailed research files (`STACK.md`, `FEATURES.md`, `ARCHITECTURE.md`, `PITFALLS.md`) are deeper references — read them on-demand when you hit a specific question.
@@ -126,8 +126,8 @@ Don't combine phases. Don't skip the verifier (`workflow.verifier=true` in confi
 ## If you get stuck
 
 - Re-read `silver-bullet.md` (it has anti-skip rules and the workflow gate descriptions)
-- Re-read `.planning/research/SUMMARY.md` "Critical Alignment Decisions" (the 5 reconciled cross-cutting decisions)
-- Check `.planning/research/PITFALLS.md` for the specific pitfall that matches your symptom
+- Re-read `research/instadecks-v1-project-research/SUMMARY.md` "Critical Alignment Decisions" (the 5 reconciled cross-cutting decisions)
+- Check `research/instadecks-v1-project-research/PITFALLS.md` for the specific pitfall that matches your symptom
 - The previous session's commit history (`git log --oneline`) is dense and atomic — diff any individual commit to see exactly what was set up
 
 Good luck. Build something that ships.

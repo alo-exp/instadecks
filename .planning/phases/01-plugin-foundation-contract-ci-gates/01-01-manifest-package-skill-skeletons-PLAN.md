@@ -66,7 +66,7 @@ Output: 7 new files. Plugin installs cleanly; skills are discoverable as `/insta
 @.planning/ROADMAP.md
 @.planning/STATE.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-CONTEXT.md
-@.planning/phases/01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
+@research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-PATTERNS.md
 @CLAUDE.md
 </context>

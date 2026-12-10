@@ -818,7 +818,7 @@ None blocking. All five CONTEXT Q-1..Q-5 have empirical or verified-pattern answ
 - `/Users/shafqat/Documents/Projects/instadecks/scripts/pptx-to-images.sh` — race-hardened (RVW-09/10/11)
 - `/Users/shafqat/.claude/plugins/cache/claude-plugins-official/plugin-dev/3ffb4b4ca81f/skills/skill-development/SKILL.md` — plugin-dev conformance source
 - `/Users/shafqat/Documents/Projects/instadecks/.planning/phases/04-instadecks-create-scaffold/04-04-SUMMARY.md` — Phase 4 close, 58/58 tests
-- `/Users/shafqat/Documents/Projects/instadecks/.planning/research/SUMMARY.md` — convergence rule LOCKED, soft-cap rationale
+- `/Users/shafqat/Documents/Projects/instadecks/research/instadecks-v1-project-research/SUMMARY.md` — convergence rule LOCKED, soft-cap rationale
 - `/Users/shafqat/Documents/Projects/instadecks/skills/create/scripts/lib/render-rationale.js` — modification target for Reviewer-Notes population
 
 ### Secondary (verified empirically in this session)

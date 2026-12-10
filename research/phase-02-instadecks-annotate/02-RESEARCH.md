@@ -509,7 +509,7 @@ function convertToPdf(pptxPath, outDir) {
 module.exports = { convertToPdf };
 ```
 
-[CITED: D-08 in CONTEXT.md; LibreOffice `-env:UserInstallation` is the documented isolated-profile flag — see `.planning/research/PITFALLS.md` Pitfall 5 and SUMMARY.md §"Critical Pitfalls" #4]
+[CITED: D-08 in CONTEXT.md; LibreOffice `-env:UserInstallation` is the documented isolated-profile flag — see `research/instadecks-v1-project-research/PITFALLS.md` Pitfall 5 and SUMMARY.md §"Critical Pitfalls" #4]
 
 ## State of the Art
 
@@ -680,7 +680,7 @@ Concrete answers per question:
 - `/Users/shafqat/Documents/Projects/instadecks/node_modules/pptxgenjs/dist/pptxgen.cjs.js` — image extension handling at line 2672 (`split('.').pop()`)
 - `/Users/shafqat/Documents/Projects/instadecks/package.json` — devDeps already include pixelmatch + pngjs
 - `/Users/shafqat/Documents/Projects/instadecks/.github/workflows/ci.yml` — Gate 6 glob auto-discovers new tests; RESERVED block lines 91-99 for soffice install
-- `/Users/shafqat/Documents/Projects/instadecks/.planning/research/SUMMARY.md` — Critical Alignment Decisions §1, §2
+- `/Users/shafqat/Documents/Projects/instadecks/research/instadecks-v1-project-research/SUMMARY.md` — Critical Alignment Decisions §1, §2
 
 ### Secondary (MEDIUM confidence)
 - LibreOffice headless `-env:UserInstallation` flag — established Phase 1 pitfall mitigation; cited in SUMMARY.md

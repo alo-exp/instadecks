@@ -50,7 +50,7 @@ Purpose: FOUND-11 + D-05 — Apache-2.0 §4(d) compliance for the public marketp
 
 <context>
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-CONTEXT.md
-@.planning/phases/01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
+@research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-PATTERNS.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-01-SUMMARY.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-07-SUMMARY.md

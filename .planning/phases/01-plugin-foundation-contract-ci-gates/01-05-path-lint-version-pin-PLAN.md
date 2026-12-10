@@ -50,7 +50,7 @@ Purpose: FOUND-02 + FOUND-05 + FOUND-08 part 2 — locks the path discipline and
 
 <context>
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-CONTEXT.md
-@.planning/phases/01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
+@research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-PATTERNS.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-01-SUMMARY.md
 @CLAUDE.md

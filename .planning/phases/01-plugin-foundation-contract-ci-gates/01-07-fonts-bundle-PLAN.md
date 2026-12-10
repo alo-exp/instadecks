@@ -52,7 +52,7 @@ Depends on Plan 02 (hooks/check-deps.sh exists with font stub to replace).
 
 <context>
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-CONTEXT.md
-@.planning/phases/01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
+@research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-PATTERNS.md
 @.planning/phases/01-plugin-foundation-contract-ci-gates/01-02-SUMMARY.md
 @hooks/check-deps.sh

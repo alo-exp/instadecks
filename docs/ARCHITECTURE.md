@@ -3,7 +3,7 @@
 This document captures high-level architecture and general design principles only.
 Detailed phase-level designs live in `docs/specs/YYYY-MM-DD-<topic>-design.md`.
 
-The full architecture spec is in `.planning/research/ARCHITECTURE.md`. This file is the maintained, evolving summary.
+The full architecture spec is in `research/instadecks-v1-project-research/ARCHITECTURE.md`. This file is the maintained, evolving summary.
 
 ## System Overview
 

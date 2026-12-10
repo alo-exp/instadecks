@@ -49,7 +49,8 @@
 - `.planning/REQUIREMENTS.md` — v1 requirements with phase traceability
 - `.planning/ROADMAP.md` — 7-phase build plan
 - `.planning/STATE.md` — current phase + progress
-- `.planning/research/SUMMARY.md` — synthesized research findings (read this first when starting a new phase)
-- `.planning/research/{STACK,FEATURES,ARCHITECTURE,PITFALLS}.md` — full research details
+- `research/instadecks-v1-project-research/SUMMARY.md` — synthesized research findings (read this first when starting a new phase)
+- `research/instadecks-v1-project-research/{STACK,FEATURES,ARCHITECTURE,PITFALLS}.md` — full research details
+- `research/<research-title>/` — home for all research. Per-phase research lives in `research/phase-NN-<phase-name>/` (`NN-RESEARCH.md`, `NN-RESEARCH-REVIEW-ROUNDS.md`). The GSD / Silver Bullet workflow still writes a new phase's `NN-RESEARCH.md` into `.planning/phases/<phase>/`; move it with `git mv` to `research/phase-NN-<phase-name>/` once its review is approved.
 
 <!-- Silver Bullet enforcement lives in silver-bullet.md (do not duplicate here). -->

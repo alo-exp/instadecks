@@ -1,6 +1,6 @@
 # Phase 1 RESEARCH Review Rounds
 
-**Artifact:** `.planning/phases/01-plugin-foundation-contract-ci-gates/01-RESEARCH.md`
+**Artifact:** `research/phase-01-plugin-foundation-contract-ci-gates/01-RESEARCH.md`
 **Reviewer:** review-research
 **Required clean passes:** 2 consecutive (per silver-bullet.md §3a-i WFIN-07)
 

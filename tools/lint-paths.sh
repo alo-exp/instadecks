@@ -21,6 +21,7 @@
 #                                — top-level narrative docs
 #   - docs/**/*.md              — narrative discussion of the patterns
 #   - .planning/**/*.md         — planning narrative
+#   - research/**/*.md          — research narrative (moved out of .planning/)
 # NOTE: skills/**/*.md (incl. SKILL.md) and tests/**/*.md DO get linted —
 # they are operational/agent-facing artifacts.
 #
@@ -38,7 +39,7 @@ cd "$(git rev-parse --show-toplevel)"
 # Trailing `|| true` keeps the pipeline alive when grep finds zero matches.
 HITS=$(git ls-files -z \
   | xargs -0 grep -HInE '/Users/|~/\.claude|/home/|C:\\\\' 2>/dev/null \
-  | grep -vE '^(tests/fixtures/|tests/path-lint\.test\.js:|tools/lint-paths\.sh:|\.silver-bullet\.json:|\.planning/HANDOFF\.json:|(^|/)README\.md:|(^|/)HANDOFF\.md:|(^|/)CLAUDE\.md:|(^|/)silver-bullet\.md:|(^|/)NOTICE:|(^|/)LICENSE:|docs/.+\.md:|\.planning/.+\.md:)' \
+  | grep -vE '^(tests/fixtures/|tests/path-lint\.test\.js:|tools/lint-paths\.sh:|\.silver-bullet\.json:|\.planning/HANDOFF\.json:|(^|/)README\.md:|(^|/)HANDOFF\.md:|(^|/)CLAUDE\.md:|(^|/)silver-bullet\.md:|(^|/)NOTICE:|(^|/)LICENSE:|docs/.+\.md:|\.planning/.+\.md:|research/.+\.md:)' \
   | grep -v 'lint-allow:hardcoded-path' \
   || true)
 

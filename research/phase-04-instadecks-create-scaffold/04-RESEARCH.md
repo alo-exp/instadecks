@@ -15,7 +15,7 @@ confidence: HIGH
 
 Phase 4 ships the single-cycle generator: agent normalizes arbitrary input into a `DeckBrief`, picks palette+typography from the bundled `design-ideas.md` (curated, **author-original**, NOT copied from Anthropic's pptx skill — see Q-1 finding), composes a per-run `render-deck.cjs` from a 9-recipe cookbook, executes it under `node` with `NODE_PATH=${CLAUDE_PLUGIN_DATA}/node_modules`, and emits PPTX + PDF + design-rationale. CRT-15 (PowerPoint compatibility) is enforced by a 3-layer gate: static lint (CI grep for `addShape\(['"]\w+['"]`), generation-time guard (same regex on agent-written cjs before exec), real-PowerPoint open (deferred to Phase 7 release gate).
 
-The dominant research finding is a **license blocker**: Anthropic's bundled pptx skill (`~/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/.../skills/pptx/`) carries `LICENSE.txt: © 2025 Anthropic, PBC. All rights reserved. ... users may not: Reproduce or copy these materials ... Create derivative works ... Distribute, sublicense`. Bundling the 10-palette + 8-typography + Avoid-list prose verbatim under Apache-2.0 with NOTICE attribution — as assumed in `.planning/research/SUMMARY.md` and Phase 4 D-04 — **violates this license**. We must author original guidance: keep the same *factual structure* (~10 palettes, ~8 type pairs, ~10 anti-patterns), but write fresh prose, choose original palette names + hex values, and cite "inspired by" rather than "verbatim from" in NOTICE.
+The dominant research finding is a **license blocker**: Anthropic's bundled pptx skill (`~/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/.../skills/pptx/`) carries `LICENSE.txt: © 2025 Anthropic, PBC. All rights reserved. ... users may not: Reproduce or copy these materials ... Create derivative works ... Distribute, sublicense`. Bundling the 10-palette + 8-typography + Avoid-list prose verbatim under Apache-2.0 with NOTICE attribution — as assumed in `research/instadecks-v1-project-research/SUMMARY.md` and Phase 4 D-04 — **violates this license**. We must author original guidance: keep the same *factual structure* (~10 palettes, ~8 type pairs, ~10 anti-patterns), but write fresh prose, choose original palette names + hex values, and cite "inspired by" rather than "verbatim from" in NOTICE.
 
 **Primary recommendation:** Adopt 4 plans (Plan 04-01 fixtures + pure-function libs → Plan 04-02 cookbook + author-original design-ideas → Plan 04-03 `runCreate` orchestrator + CLI + CI lint gate → Plan 04-04 `SKILL.md` full body + integration test + `POWERPOINT-COMPATIBILITY.md` checklist). Mirror Phase 3's plan layout (4–5 plans, ~10–13 tests) and `node:test`/`node:assert` pattern. Pin no new runtime deps; `tools/lint-pptxgenjs-enums.js` is shell+node only.
 
@@ -373,7 +373,7 @@ function lintCjs(src, { filename = 'render-deck.cjs' } = {}) {
 > - **Create derivative works** based on these materials
 > - **Distribute, sublicense, or transfer** these materials to any third party
 
-**Conflict:** `.planning/research/SUMMARY.md` lines 35, 343, and Phase 4 D-04 say the 10 palettes / 8 typography / 10 anti-patterns ship "verbatim from Anthropic-bundled `pptx` skill's design-ideas guidance, attributed in NOTICE." This is **incompatible** with Apache-2.0 redistribution. Bundling the prose, palette names, hex values, font-pair names, or Avoid-list wording verbatim would violate Anthropic's terms.
+**Conflict:** `research/instadecks-v1-project-research/SUMMARY.md` lines 35, 343, and Phase 4 D-04 say the 10 palettes / 8 typography / 10 anti-patterns ship "verbatim from Anthropic-bundled `pptx` skill's design-ideas guidance, attributed in NOTICE." This is **incompatible** with Apache-2.0 redistribution. Bundling the prose, palette names, hex values, font-pair names, or Avoid-list wording verbatim would violate Anthropic's terms.
 
 **Recommendation (LOCK):**
 1. **Author-original `design-ideas.md` and `design-ideas.json`.** Use the *factual structure* (≈10 named palettes with primary/secondary/accent hexes; ≈8 header+body font pairings; ≈10 anti-patterns covering: layout repetition, body-text centering, size contrast, default blue, mixed spacing, partial styling, text-only slides, padding, low contrast, AI-tell accent lines).
@@ -381,7 +381,7 @@ function lintCjs(src, { filename = 'render-deck.cjs' } = {}) {
 3. **Pick original font pairings.** IBM Plex Sans (already bundled, OFL) becomes the body anchor; pair with widely-installed open or system headers (Cambria/Calibri are MS proprietary but they're font *names* requested at render — not redistributed assets, so naming them is fine).
 4. **NOTICE attribution:** "Design-ideas guidance is original to this project; the structural pattern (curated palettes + curated typography pairings + anti-patterns list) is inspired by the public design-systems literature." — *NOT* "carried verbatim from."
 5. **R18 AI-tell detection in `/review`** (already shipped Phase 3) DOES correctly detect the "accent lines under titles" pattern. That detection code is original — no license issue. The Anti-pattern *concept* (AI accent lines) is unprotectable; the *prose* that describes it is.
-6. **Update `.planning/research/SUMMARY.md` and `.planning/research/FEATURES.md`** in a follow-up doc-fix commit (out of scope for P4 plan execution but flagged here so planner can include a "Phase 4 corrects prior research"-style note in design-rationale).
+6. **Update `research/instadecks-v1-project-research/SUMMARY.md` and `research/instadecks-v1-project-research/FEATURES.md`** in a follow-up doc-fix commit (out of scope for P4 plan execution but flagged here so planner can include a "Phase 4 corrects prior research"-style note in design-rationale).
 
 **Confidence:** HIGH `[VERIFIED: read LICENSE.txt directly 2026-04-28]`
 
@@ -1050,7 +1050,7 @@ function pluginDataNodeModules() {
 - `skills/annotate/scripts/index.js` — `runAnnotate` shape `[VERIFIED]`
 - `.planning/phases/03-instadecks-review/03-02-PLAN.md` — plan structure pattern `[VERIFIED]`
 - `tests/review-runtime.test.js` + `tests/review-integration.test.js` — Q-5 test pattern `[VERIFIED]`
-- `.planning/PROJECT.md` + `.planning/ROADMAP.md` + `.planning/research/SUMMARY.md` `[VERIFIED]`
+- `.planning/PROJECT.md` + `.planning/ROADMAP.md` + `research/instadecks-v1-project-research/SUMMARY.md` `[VERIFIED]`
 - `CLAUDE.md` (project) — invariants `[VERIFIED]`
 
 ### Secondary (MEDIUM confidence)
